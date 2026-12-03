@@ -20,9 +20,9 @@
 
 ## 🕒 Weekly Development Breakdown
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C142%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C143%20hrs%206%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-326%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-326%20hrs%2035%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -67,49 +67,49 @@ Sunday                   1380 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Go                       4 hrs 3 mins        ██████████░░░░░░░░░░░░░░░   39.06 % 
-YAML                     1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
-Bash                     1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.56 % 
-Other                    58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.44 % 
-JavaScript               52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 % 
+Go                       3 hrs 21 mins       ████████░░░░░░░░░░░░░░░░░   31.37 % 
+Bash                     1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
+YAML                     1 hr 9 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
+Markdown                 1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
+Other                    1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 24 mins       █████████████░░░░░░░░░░░░   51.97 % 
-Opencode Cli             3 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   30.13 % 
-OpenCode                 1 hr 51 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
+VS Code                  5 hrs 42 mins       █████████████░░░░░░░░░░░░   53.43 % 
+Opencode Cli             3 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   29.02 % 
+OpenCode                 1 hr 52 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
 
 🐱‍💻 Projects: 
-nexus-be                 4 hrs 53 mins       ████████████░░░░░░░░░░░░░   47.03 % 
-k6-perf-test             2 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   20.61 % 
-gitlab                   1 hr 43 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
-sso                      50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 % 
-cahayabahari89           47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
+nexus-be                 4 hrs 7 mins        ██████████░░░░░░░░░░░░░░░   38.57 % 
+k6-perf-test             2 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
+gitlab                   1 hr 38 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.44 % 
+sso                      50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
+cahayabahari89           47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
 
 💻 Operating System: 
-Linux                    10 hrs 24 mins      █████████████████████████   100.00 % 
+Linux                    10 hrs 40 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 5 mins (77.83%)
+⏱ AI Coding Time: 8 hrs 23 mins (78.51%)
 
-✍️ 3,215 lines written by AI, 69 lines written by hand (97.9% AI-written)
+✍️ 3,386 lines written by AI, 32 lines written by hand (99.06% AI-written)
 
-🔤 17,540,166 Input Tokens, 788,131 Output Tokens
+🔤 18,507,780 Input Tokens, 812,935 Output Tokens
 
-💵 $717.35 Estimated AI Cost This Week
+💵 $724.47 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 113 AI Prompts
+🧠 12 AI Sessions, 122 AI Prompts
 
-DeepSeek                 3,292 lines         █████████████████████████   100.00 % 
+DeepSeek                 3,440 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.9% of written lines came from AI
-📝 Concise Prompter — average 107 characters per prompt
+🤖 AI-Driven — 99.06% of written lines came from AI
+📝 Concise Prompter — average 120 characters per prompt
 🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 3.97% of changed lines were hand-edited
+🚀 High AI Trust — 2.47% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -129,7 +129,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/redzjovi/redzjovi/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-12-02 19:36:48 UTC
+ Last Updated on 2026-12-03 23:11:15 UTC
 <!--END_SECTION:waka-->
 
 ## Get in touch
