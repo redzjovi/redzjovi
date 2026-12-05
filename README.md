@@ -67,49 +67,49 @@ Sunday                   1380 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Go                       3 hrs 21 mins       ████████░░░░░░░░░░░░░░░░░   31.37 % 
-Bash                     1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
-YAML                     1 hr 9 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
-Markdown                 1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
-Other                    1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
+Go                       2 hrs 43 mins       ███████░░░░░░░░░░░░░░░░░░   28.36 % 
+Bash                     1 hr 21 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
+Markdown                 1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.53 % 
+YAML                     1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
+Other                    48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 42 mins       █████████████░░░░░░░░░░░░   53.43 % 
-Opencode Cli             3 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   29.02 % 
-OpenCode                 1 hr 52 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
+VS Code                  4 hrs 57 mins       █████████████░░░░░░░░░░░░   51.72 % 
+Opencode Cli             2 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   28.96 % 
+OpenCode                 1 hr 51 mins        █████░░░░░░░░░░░░░░░░░░░░   19.31 % 
 
 🐱‍💻 Projects: 
-nexus-be                 4 hrs 7 mins        ██████████░░░░░░░░░░░░░░░   38.57 % 
-k6-perf-test             2 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
-gitlab                   1 hr 38 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.44 % 
-sso                      50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
-cahayabahari89           47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
+nexus-be                 3 hrs 37 mins       █████████░░░░░░░░░░░░░░░░   37.85 % 
+k6-perf-test             2 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   24.12 % 
+gitlab                   1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
+sso                      50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
+cahayabahari89           47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.18 % 
 
 💻 Operating System: 
-Linux                    10 hrs 40 mins      █████████████████████████   100.00 % 
+Linux                    9 hrs 35 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 23 mins (78.51%)
+⏱ AI Coding Time: 7 hrs 35 mins (79.09%)
 
-✍️ 3,386 lines written by AI, 32 lines written by hand (99.06% AI-written)
+✍️ 2,451 lines written by AI, 28 lines written by hand (98.87% AI-written)
 
-🔤 18,507,780 Input Tokens, 812,935 Output Tokens
+🔤 17,802,906 Input Tokens, 672,225 Output Tokens
 
-💵 $724.47 Estimated AI Cost This Week
+💵 $651.64 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 122 AI Prompts
+🧠 11 AI Sessions, 111 AI Prompts
 
-DeepSeek                 3,440 lines         █████████████████████████   100.00 % 
+DeepSeek                 2,501 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.06% of written lines came from AI
-📝 Concise Prompter — average 120 characters per prompt
+🤖 AI-Driven — 98.87% of written lines came from AI
+📝 Concise Prompter — average 128 characters per prompt
 🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 2.47% of changed lines were hand-edited
+🚀 High AI Trust — 3.1% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -129,7 +129,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/redzjovi/redzjovi/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-12-04 12:24:55 UTC
+ Last Updated on 2026-12-05 05:35:05 UTC
 <!--END_SECTION:waka-->
 
 ## Get in touch
