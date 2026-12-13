@@ -30,7 +30,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 191.3 kB Used in GitHub's Storage 
+> 📦 191.4 kB Used in GitHub's Storage 
  > 
 > 🏆 123 Contributions in the Year 2026
  > 
@@ -67,48 +67,48 @@ Sunday                   1380 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 2 hrs 33 mins       ████████░░░░░░░░░░░░░░░░░   31.13 % 
-Svelte                   1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-Bash                     1 hr 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
-Other                    1 hr 2 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
-Python                   34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
+Markdown                 2 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   30.25 % 
+Svelte                   1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.61 % 
+Bash                     1 hr 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
+Other                    1 hr 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.93 % 
+TypeScript               38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 44 mins       ██████████████████░░░░░░░   70.00 % 
-Opencode Cli             1 hr 42 mins        █████░░░░░░░░░░░░░░░░░░░░   20.92 % 
-OpenCode                 44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+VS Code                  6 hrs 14 mins       ████████████████░░░░░░░░░   64.88 % 
+Opencode Cli             2 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
+OpenCode                 1 hr 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
 
 🐱‍💻 Projects: 
-gitlab                   3 hrs 8 mins        ██████████░░░░░░░░░░░░░░░   38.34 % 
-cahayabahari89           2 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   29.65 % 
-nexus-be                 1 hr 21 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
-jira                     34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
-k6-perf-test             22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
+cahayabahari89           3 hrs 49 mins       ██████████░░░░░░░░░░░░░░░   39.87 % 
+gitlab                   3 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   32.71 % 
+nexus-be                 1 hr 21 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
+jira                     34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
+k6-perf-test             22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
 
 💻 Operating System: 
-Linux                    8 hrs 11 mins       █████████████████████████   100.00 % 
+Linux                    9 hrs 36 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 35 mins (80.37%)
+⏱ AI Coding Time: 8 hrs (83.25%)
 
-✍️ 5,504 lines written by AI, 221 lines written by hand (96.14% AI-written)
+✍️ 6,808 lines written by AI, 221 lines written by hand (96.86% AI-written)
 
-🔤 4,010,711 Input Tokens, 1,042,552 Output Tokens
+🔤 4,921,885 Input Tokens, 1,135,062 Output Tokens
 
-💵 $532.81 Estimated AI Cost This Week
+💵 $743.85 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 92 AI Prompts
+🧠 16 AI Sessions, 118 AI Prompts
 
-DeepSeek                 5,528 lines         █████████████████████████   100.00 % 
+DeepSeek                 6,897 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.14% of written lines came from AI
-📝 Concise Prompter — average 221 characters per prompt
+🤖 AI-Driven — 96.86% of written lines came from AI
+📝 Concise Prompter — average 183 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 4.13% of changed lines were hand-edited
+🚀 High AI Trust — 3.34% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -128,7 +128,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/redzjovi/redzjovi/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-12-12 13:16:05 UTC
+ Last Updated on 2026-12-13 11:07:52 UTC
 <!--END_SECTION:waka-->
 
 ## Get in touch
