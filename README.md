@@ -67,51 +67,50 @@ Sunday                   1380 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 4 hrs               ██████░░░░░░░░░░░░░░░░░░░   24.99 % 
-Bash                     2 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
-Python                   2 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
-Go                       1 hr 51 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.55 % 
-Other                    1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
+Markdown                 3 hrs 51 mins       ███████░░░░░░░░░░░░░░░░░░   26.38 % 
+Bash                     2 hrs 45 mins       █████░░░░░░░░░░░░░░░░░░░░   18.81 % 
+Python                   2 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
+Go                       1 hr 51 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.64 % 
+Other                    1 hr 46 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 57 mins       ████████████░░░░░░░░░░░░░   49.62 % 
-Opencode Cli             5 hrs 50 mins       █████████░░░░░░░░░░░░░░░░   36.41 % 
-OpenCode                 2 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
+VS Code                  7 hrs 12 mins       ████████████░░░░░░░░░░░░░   49.18 % 
+Opencode Cli             5 hrs 32 mins       █████████░░░░░░░░░░░░░░░░   37.83 % 
+OpenCode                 1 hr 54 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
 
 🐱‍💻 Projects: 
-erp-wang                 4 hrs 38 mins       ███████░░░░░░░░░░░░░░░░░░   28.97 % 
-gitlab                   3 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   24.31 % 
-ghostmplay               2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-cahayabahari89           1 hr 46 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
-jira                     1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
+erp-wang                 4 hrs 38 mins       ████████░░░░░░░░░░░░░░░░░   31.71 % 
+gitlab                   4 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   29.88 % 
+ghostmplay               2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
+jira                     1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
+github                   51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
 
 💻 Operating System: 
-Linux                    16 hrs 2 mins       █████████████████████████   100.00 % 
+Linux                    14 hrs 39 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 29 mins (84.11%)
+⏱ AI Coding Time: 11 hrs 56 mins (81.56%)
 
-✍️ 19,970 lines written by AI, 66 lines written by hand (99.67% AI-written)
+✍️ 16,693 lines written by AI, 142 lines written by hand (99.16% AI-written)
 
-🔤 14,147,083 Input Tokens, 1,394,298 Output Tokens
+🔤 12,890,913 Input Tokens, 1,268,096 Output Tokens
 
-💵 $1211.40 Estimated AI Cost This Week
+💵 $967.54 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 168 AI Prompts
+🧠 14 AI Sessions, 142 AI Prompts
 
-DeepSeek                 14,440 lines        ██████████████████░░░░░░░   71.71 % 
-Qwen                     5,581 lines         ███████░░░░░░░░░░░░░░░░░░   27.72 % 
-K                        116 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+DeepSeek                 11,149 lines        █████████████████░░░░░░░░   66.18 % 
+Qwen                     5,581 lines         ████████░░░░░░░░░░░░░░░░░   33.13 % 
+K                        116 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.67% of written lines came from AI
-📝 Concise Prompter — average 97 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 0.56% of changed lines were hand-edited
+🤖 AI-Driven — 99.16% of written lines came from AI
+📝 Concise Prompter — average 107 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 1.12% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -131,7 +130,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/redzjovi/redzjovi/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-12-21 03:31:45 UTC
+ Last Updated on 2026-12-22 05:05:53 UTC
 <!--END_SECTION:waka-->
 
 ## Get in touch
