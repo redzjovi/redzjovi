@@ -67,49 +67,49 @@ Sunday                   1380 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    4 hrs 50 mins       ██████████░░░░░░░░░░░░░░░   41.21 % 
-Markdown                 2 hrs 35 mins       ██████░░░░░░░░░░░░░░░░░░░   22.13 % 
-Python                   2 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
-Vue                      50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
-TypeScript               28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
+Other                    6 hrs 49 mins       ███████████████░░░░░░░░░░   60.02 % 
+Markdown                 2 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
+Python                   2 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   18.22 % 
+CSV                      10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
+Bash                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
 
 🔥 Editors: 
-Opencode Cli             5 hrs 48 mins       ████████████░░░░░░░░░░░░░   49.54 % 
-VS Code                  4 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   35.96 % 
-OpenCode                 1 hr 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.50 % 
+Opencode Cli             6 hrs 13 mins       ██████████████░░░░░░░░░░░   54.73 % 
+VS Code                  3 hrs 25 mins       ████████░░░░░░░░░░░░░░░░░   30.06 % 
+OpenCode                 1 hr 43 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
 
 🐱‍💻 Projects: 
-gitlab                   7 hrs 8 mins        ███████████████░░░░░░░░░░   60.82 % 
-erp-wang                 2 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   18.57 % 
-jira                     1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
-nexus-doc                34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
-sso                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
+gitlab                   7 hrs 31 mins       █████████████████░░░░░░░░   66.12 % 
+mytripadvisor            1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
+jira                     1 hr 10 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
+nexus-doc                48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
+sso                      18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
 
 💻 Operating System: 
-Linux                    11 hrs 44 mins      █████████████████████████   100.00 % 
+Linux                    11 hrs 22 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 2 mins (93.99%)
+⏱ AI Coding Time: 10 hrs 40 mins (93.8%)
 
-✍️ 6,064 lines written by AI, 119 lines written by hand (98.08% AI-written)
+✍️ 3,850 lines written by AI, 119 lines written by hand (97.0% AI-written)
 
-🔤 8,722,405 Input Tokens, 764,132 Output Tokens
+🔤 5,671,295 Input Tokens, 1,007,661 Output Tokens
 
-💵 $665.44 Estimated AI Cost This Week
+💵 $816.05 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 136 AI Prompts
+🧠 10 AI Sessions, 126 AI Prompts
 
-DeepSeek                 4,848 lines         ████████████████████░░░░░   78.84 % 
-Qwen                     1,301 lines         █████░░░░░░░░░░░░░░░░░░░░   21.16 % 
+DeepSeek                 3,908 lines         █████████████████████████   99.97 % 
+Qwen                     1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.08% of written lines came from AI
-📝 Concise Prompter — average 55 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 2.09% of changed lines were hand-edited
+🤖 AI-Driven — 97.0% of written lines came from AI
+📝 Concise Prompter — average 232 characters per prompt
+🔁 Iterative Prompter — average 13 prompts per session
+🚀 High AI Trust — 3.1% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -129,7 +129,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/redzjovi/redzjovi/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-12-24 04:29:29 UTC
+ Last Updated on 2026-12-25 04:07:48 UTC
 <!--END_SECTION:waka-->
 
 ## Get in touch
