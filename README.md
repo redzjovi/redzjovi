@@ -20,9 +20,9 @@
 
 ## 🕒 Weekly Development Breakdown
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C176%20hrs%203%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C176%20hrs%2029%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-368%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-372%20hrs%2018%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -30,7 +30,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 192.2 kB Used in GitHub's Storage 
+> 📦 192.4 kB Used in GitHub's Storage 
  > 
 > 🏆 124 Contributions in the Year 2026
  > 
@@ -67,47 +67,47 @@ Sunday                   1380 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    15 hrs 55 mins      █████████████████████░░░░   85.92 % 
-Markdown                 52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.75 % 
-Svelte                   47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
-YAML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
-TypeScript               11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+Other                    16 hrs 58 mins      █████████████████████░░░░   84.49 % 
+Markdown                 52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.38 % 
+Svelte                   47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
+TypeScript               41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+YAML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
 
 🔥 Editors: 
-Opencode Cli             13 hrs 45 mins      ███████████████████░░░░░░   74.22 % 
-VS Code                  4 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   21.73 % 
-OpenCode                 45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 % 
+Opencode Cli             14 hrs 49 mins      ██████████████████░░░░░░░   73.79 % 
+VS Code                  4 hrs 28 mins       ██████░░░░░░░░░░░░░░░░░░░   22.30 % 
+OpenCode                 47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
 
 🐱‍💻 Projects: 
-mytripadvisor            12 hrs 27 mins      █████████████████░░░░░░░░   67.23 % 
-gitlab                   4 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   26.54 % 
-nexus-doc                36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
-sso                      18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
-jira                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+mytripadvisor            14 hrs 1 min        █████████████████░░░░░░░░   69.78 % 
+gitlab                   4 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   24.47 % 
+nexus-doc                36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
+sso                      18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
+jira                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
 
 💻 Operating System: 
-Linux                    18 hrs 31 mins      █████████████████████████   100.00 % 
+Linux                    20 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 33 mins (94.73%)
+⏱ AI Coding Time: 19 hrs 6 mins (95.14%)
 
 ✍️ 0 lines written by AI, 118 lines written by hand (0.0% AI-written)
 
-🔤 12,174,741 Input Tokens, 2,300,509 Output Tokens
+🔤 13,296,864 Input Tokens, 2,517,646 Output Tokens
 
-💵 $2763.45 Estimated AI Cost This Week
+💵 $3060.39 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 214 AI Prompts
+🧠 10 AI Sessions, 236 AI Prompts
 
 DeepSeek                 3 lines             ███████████████████░░░░░░   75.00 % 
 Qwen                     1 lines             ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 159 characters per prompt
+📝 Concise Prompter — average 150 characters per prompt
 🔁 Iterative Prompter — average 24 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -129,7 +129,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/redzjovi/redzjovi/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-12-27 03:49:09 UTC
+ Last Updated on 2026-12-28 04:12:51 UTC
 <!--END_SECTION:waka-->
 
 ## Get in touch
