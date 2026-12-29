@@ -20,9 +20,9 @@
 
 ## 🕒 Weekly Development Breakdown
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C176%20hrs%2029%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C176%20hrs%2059%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-372%20hrs%2018%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-373%20hrs%2051%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -67,48 +67,47 @@ Sunday                   1380 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    16 hrs 58 mins      █████████████████████░░░░   84.49 % 
-Markdown                 52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.38 % 
-Svelte                   47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
-TypeScript               41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
-YAML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
+Other                    16 hrs 12 mins      █████████████████████░░░░   85.09 % 
+Svelte                   47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+TypeScript               41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
+Markdown                 36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
+YAML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
 
 🔥 Editors: 
-Opencode Cli             14 hrs 49 mins      ██████████████████░░░░░░░   73.79 % 
-VS Code                  4 hrs 28 mins       ██████░░░░░░░░░░░░░░░░░░░   22.30 % 
-OpenCode                 47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+Opencode Cli             14 hrs 21 mins      ███████████████████░░░░░░   75.34 % 
+VS Code                  3 hrs 55 mins       █████░░░░░░░░░░░░░░░░░░░░   20.63 % 
+OpenCode                 46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 % 
 
 🐱‍💻 Projects: 
-mytripadvisor            14 hrs 1 min        █████████████████░░░░░░░░   69.78 % 
-gitlab                   4 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   24.47 % 
-nexus-doc                36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
-sso                      18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
-jira                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
+mytripadvisor            14 hrs 12 mins      ███████████████████░░░░░░   74.58 % 
+gitlab                   4 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   22.46 % 
+nexus-doc                19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
+jira                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 
 💻 Operating System: 
-Linux                    20 hrs 5 mins       █████████████████████████   100.00 % 
+Linux                    19 hrs 3 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 6 mins (95.14%)
+⏱ AI Coding Time: 18 hrs 18 mins (96.12%)
 
-✍️ 0 lines written by AI, 118 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 42 lines written by hand (0.0% AI-written)
 
-🔤 13,296,864 Input Tokens, 2,517,646 Output Tokens
+🔤 12,965,317 Input Tokens, 2,471,304 Output Tokens
 
-💵 $3060.39 Estimated AI Cost This Week
+💵 $3087.04 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 236 AI Prompts
+🧠 9 AI Sessions, 226 AI Prompts
 
 DeepSeek                 3 lines             ███████████████████░░░░░░   75.00 % 
 Qwen                     1 lines             ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 150 characters per prompt
-🔁 Iterative Prompter — average 24 prompts per session
+📝 Concise Prompter — average 152 characters per prompt
+🔁 Iterative Prompter — average 25 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -129,7 +128,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/redzjovi/redzjovi/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-12-28 04:12:51 UTC
+ Last Updated on 2026-12-29 05:33:33 UTC
 <!--END_SECTION:waka-->
 
 ## Get in touch
