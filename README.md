@@ -32,7 +32,7 @@
 
 > 📦 192.4 kB Used in GitHub's Storage 
  > 
-> 🏆 124 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -67,47 +67,43 @@ Sunday                   1380 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    12 hrs 42 mins      █████████████████████░░░░   82.58 % 
-Svelte                   47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
-TypeScript               41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
-Markdown                 27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
-YAML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+Other                    9 hrs 57 mins       ████████████████████░░░░░   78.52 % 
+Svelte                   1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.79 % 
+TypeScript               41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
+YAML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+Markdown                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
 
 🔥 Editors: 
-Opencode Cli             12 hrs 9 mins       ████████████████████░░░░░   79.01 % 
-VS Code                  2 hrs 34 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.68 % 
-OpenCode                 39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
+Opencode Cli             10 hrs 9 mins       ████████████████████░░░░░   80.12 % 
+VS Code                  2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
+OpenCode                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
 
 🐱‍💻 Projects: 
-mytripadvisor            14 hrs 12 mins      ███████████████████████░░   92.28 % 
-gitlab                   46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
-nexus-doc                13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
-jira                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+mytripadvisor            12 hrs 40 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    15 hrs 23 mins      █████████████████████████   100.00 % 
+Linux                    12 hrs 40 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 42 mins (95.56%)
+⏱ AI Coding Time: 11 hrs 59 mins (94.61%)
 
 ✍️ 0 lines written by AI, 9 lines written by hand (0.0% AI-written)
 
-🔤 10,590,495 Input Tokens, 2,298,253 Output Tokens
+🔤 9,429,004 Input Tokens, 1,887,398 Output Tokens
 
-💵 $2779.71 Estimated AI Cost This Week
+💵 $2462.56 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 182 AI Prompts
+🧠 4 AI Sessions, 156 AI Prompts
 
-DeepSeek                 3 lines             ███████████████████░░░░░░   75.00 % 
-Qwen                     1 lines             ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 176 characters per prompt
-🔁 Iterative Prompter — average 23 prompts per session
+📝 Concise Prompter — average 56 characters per prompt
+🔁 Iterative Prompter — average 39 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -128,7 +124,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/redzjovi/redzjovi/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-12-31 04:41:05 UTC
+ Last Updated on 2027-01-01 04:56:36 UTC
 <!--END_SECTION:waka-->
 
 ## Get in touch
