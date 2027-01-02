@@ -67,44 +67,43 @@ Sunday                   1380 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    9 hrs 57 mins       ████████████████████░░░░░   78.52 % 
-Svelte                   1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.79 % 
-TypeScript               41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
-YAML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
-Markdown                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
+Other                    4 hrs 38 mins       █████████████████████░░░░   83.16 % 
+TypeScript               30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
+YAML                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+Markdown                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
 
 🔥 Editors: 
-Opencode Cli             10 hrs 9 mins       ████████████████████░░░░░   80.12 % 
-VS Code                  2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-OpenCode                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
+Opencode Cli             4 hrs 40 mins       █████████████████████░░░░   83.91 % 
+VS Code                  51 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
+OpenCode                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
 
 🐱‍💻 Projects: 
-mytripadvisor            12 hrs 40 mins      █████████████████████████   100.00 % 
+mytripadvisor            5 hrs 34 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    12 hrs 40 mins      █████████████████████████   100.00 % 
+Linux                    5 hrs 34 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 59 mins (94.61%)
+⏱ AI Coding Time: 5 hrs 30 mins (98.64%)
 
-✍️ 0 lines written by AI, 9 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 9,429,004 Input Tokens, 1,887,398 Output Tokens
+🔤 4,675,255 Input Tokens, 772,756 Output Tokens
 
-💵 $2462.56 Estimated AI Cost This Week
+💵 $1134.52 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 156 AI Prompts
+🧠 3 AI Sessions, 94 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 56 characters per prompt
-🔁 Iterative Prompter — average 39 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 47 characters per prompt
+🔁 Iterative Prompter — average 31 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -124,7 +123,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/redzjovi/redzjovi/master/assets/bar_graph.png)
 
 
- Last Updated on 2027-01-01 04:56:36 UTC
+ Last Updated on 2027-01-02 04:26:34 UTC
 <!--END_SECTION:waka-->
 
 ## Get in touch
